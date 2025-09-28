@@ -1,0 +1,12 @@
+langchain==0.2.7
+playwright==1.44
+requests[socks]
+yara-python
+pydantic
+pinecone-client
+python-torctl
+sigma-cli
+scapy
+openai
+python-dotenv
+colorama
